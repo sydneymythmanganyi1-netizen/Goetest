@@ -1,0 +1,8 @@
+{
+  "name": "Chancery",
+  "description": "Offline political game creation studio and interactive narrative engine with Twine branching, interconnected institutions, pop-ups, codex, and standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
